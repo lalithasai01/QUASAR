@@ -1,0 +1,101 @@
+delivery_id,original_row_id,pickup_area,destination_area,delivery_method,pickup_datetime,distance_km,traffic_level,first_estimate_min,expected_arrival,delivery_status,actual_arrival,actual_time_min,data_source,trip_notes
+DEL-KKD-001,ROW-001,Cinema Road Commercial,Sarpavaram Junction,Scooter,2026-11-01 11:09,6.6,Medium,22,2026-11-01 11:31,Unfinished,,,Simulated,Scooter mechanical breakdown
+DEL-KKD-002,ROW-002,Cinema Road Commercial,Sarpavaram Junction,Scooter,2026-11-01 13:27,4.6,Jam,22,2026-11-01 13:49,Completed,2026-11-01 13:52,25.0,Simulated,Signal delays encountered
+DEL-KKD-003,ROW-003,Cinema Road Commercial,Gaigolupadu Hostels,Scooter,2026-11-01 15:18,3.7,Low,13,2026-11-01 15:31,Unfinished,,,Simulated,Customer phone unreachable at gate
+DEL-KKD-004,ROW-004,Cinema Road Commercial,Gaigolupadu Hostels,Bicycle,2026-11-01 17:19,1.1,Low,10,2026-11-01 17:29,Completed,2026-11-01 17:33,14.4,Simulated,Signal delays encountered
+DEL-KKD-005,ROW-005,Kakinada Main Road,Gaigolupadu Hostels,Bicycle,2026-11-01 19:36,2.3,Jam,28,2026-11-01 20:04,Completed,2026-11-01 20:03,27.7,Simulated,Delivered on schedule
+DEL-KKD-006,ROW-006,Cinema Road Commercial,Sarpavaram Junction,Bicycle,2026-11-01 22:26,1.2,Medium,17,2026-11-01 22:43,Completed,2026-11-01 22:40,14.3,Simulated,Rider took shortcut
+DEL-KKD-007,ROW-007,Kakinada Main Road,Ramanayyapeta (JNTUK),Scooter,2026-11-02 00:32,6.9,Medium,23,2026-11-02 00:55,Completed,2026-11-02 00:56,24.2,Simulated,Delivered on schedule
+DEL-KKD-008,ROW-008,Jagannaickpur Market,Gaigolupadu Hostels,Scooter,2026-11-02 02:37,4.6,Low,15,2026-11-02 02:52,Unfinished,,,Simulated,Customer phone unreachable at gate
+DEL-KKD-009,ROW-009,Kakinada Main Road,Atchampeta,Scooter,2026-11-02 04:10,4.5,Medium,17,2026-11-02 04:27,Completed,2026-11-02 04:30,20.4,Simulated,Signal delays encountered
+DEL-KKD-010,ROW-010,Jagannaickpur Market,Sarpavaram Junction,Scooter,2026-11-02 06:28,4.4,Low,15,2026-11-02 06:43,Completed,2026-11-02 06:44,16.8,Simulated,Delivered on schedule
+DEL-KKD-011,ROW-011,Kakinada Main Road,Ramanayyapeta (JNTUK),Scooter,2026-11-02 09:43,7.3,Medium,24,2026-11-02 10:07,Completed,2026-11-02 10:04,21.4,Simulated,Rider took shortcut
+DEL-KKD-012,ROW-012,Kakinada Main Road,Sarpavaram Junction,Scooter,2026-11-02 11:06,4.3,Medium,16,2026-11-02 11:22,Completed,2026-11-02 11:22,16.8,Simulated,Delivered on schedule
+DEL-KKD-013,ROW-013,Kakinada Main Road,Gaigolupadu Hostels,Scooter,2026-11-02 13:30,5.5,Jam,24,2026-11-02 13:54,Unfinished,,,Simulated,Severe road waterlogging
+DEL-KKD-014,ROW-014,Cinema Road Commercial,Gaigolupadu Hostels,Scooter,2026-11-02 15:42,4.2,Medium,16,2026-11-02 15:58,Completed,2026-11-02 15:58,16.4,Simulated,Delivered on schedule
+DEL-KKD-015,ROW-015,Jagannaickpur Market,Ramanayyapeta (JNTUK),Scooter,2026-11-02 17:20,6.7,Low,20,2026-11-02 17:40,Cancelled,,,Simulated,Incorrect hostel address
+DEL-KKD-016,ROW-016,Jagannaickpur Market,Atchampeta,Bicycle,2026-11-02 20:40,2.2,High,20,2026-11-02 21:00,Completed,2026-11-02 20:59,19.7,Simulated,Delivered on schedule
+DEL-KKD-017,ROW-017,Cinema Road Commercial,Atchampeta,Scooter,2026-11-02 22:43,4.9,Medium,18,2026-11-02 23:01,Unfinished,,,Simulated,Severe road waterlogging
+DEL-KKD-018,ROW-018,Kakinada Main Road,Sarpavaram Junction,Bicycle,2026-11-03 00:39,2.1,Low,15,2026-11-03 00:54,Unfinished,,,Simulated,Customer phone unreachable at gate
+DEL-KKD-019,ROW-019,Kakinada Main Road,Atchampeta,Scooter,2026-11-03 02:16,4.2,Low,19,2026-11-03 02:35,Completed,2026-11-03 02:38,22.7,Simulated,Signal delays encountered
+DEL-KKD-020,ROW-020,Cinema Road Commercial,Gaigolupadu Hostels,Scooter,2026-11-03 04:20,4.7,Low,15,2026-11-03 04:35,Completed,2026-11-03 04:38,18.3,Simulated,Signal delays encountered
+DEL-KKD-021,ROW-021,Cinema Road Commercial,Sarpavaram Junction,Bicycle,2026-11-03 07:24,2.8,Medium,20,2026-11-03 07:44,Completed,2026-11-03 07:44,20.4,Simulated,Delivered on schedule
+DEL-KKD-022,ROW-022,Jagannaickpur Market,Sarpavaram Junction,Scooter,2026-11-03 09:22,3.2,Medium,14,2026-11-03 09:36,Cancelled,,,Simulated,Customer cancelled order post-pickup
+DEL-KKD-023,ROW-023,Kakinada Main Road,Atchampeta,Scooter,2026-11-03 11:25,4.2,Medium,16,2026-11-03 11:41,Completed,2026-11-03 11:44,19.4,Simulated,Signal delays encountered
+DEL-KKD-024,ROW-024,Kakinada Main Road,Atchampeta,Scooter,2026-11-03 13:26,3.6,High,18,2026-11-03 13:44,Completed,2026-11-03 13:46,20.0,Simulated,Delivered on schedule
+DEL-KKD-025,ROW-025,Jagannaickpur Market,Ramanayyapeta (JNTUK),Scooter,2026-11-03 15:12,5.3,Low,17,2026-11-03 15:29,Completed,2026-11-03 15:33,21.3,Simulated,Signal delays encountered
+DEL-KKD-026,ROW-026,Cinema Road Commercial,Atchampeta,Scooter,2026-11-03 18:23,4.2,Jam,21,2026-11-03 18:44,Completed,2026-11-03 18:41,18.6,Simulated,Delivered on schedule
+DEL-KKD-027,ROW-027,Kakinada Main Road,Atchampeta,Bicycle,2026-11-03 20:33,2.9,Jam,30,2026-11-03 21:03,Completed,2026-11-03 21:03,30.7,Simulated,Delivered on schedule
+DEL-KKD-028,ROW-028,Kakinada Main Road,Gaigolupadu Hostels,Scooter,2026-11-03 22:25,6.9,Medium,23,2026-11-03 22:48,Cancelled,,,Simulated,Incorrect hostel address
+DEL-KKD-029,ROW-029,Jagannaickpur Market,Sarpavaram Junction,Scooter,2026-11-04 00:07,6.8,Medium,22,2026-11-04 00:29,Completed,2026-11-04 00:31,24.9,Simulated,Signal delays encountered
+DEL-KKD-030,ROW-030,Jagannaickpur Market,Atchampeta,Scooter,2026-11-04 02:31,4.7,Medium,17,2026-11-04 02:48,Unfinished,,,Simulated,Scooter mechanical breakdown
+DEL-KKD-031,ROW-031,Kakinada Main Road,Sarpavaram Junction,Scooter,2026-11-04 05:33,4.7,Medium,17,2026-11-04 05:50,Completed,2026-11-04 05:51,18.8,Simulated,Delivered on schedule
+DEL-KKD-032,ROW-032,Kakinada Main Road,Atchampeta,Scooter,2026-11-04 07:24,5.4,Low,17,2026-11-04 07:41,Completed,2026-11-04 07:42,18.6,Simulated,Delivered on schedule
+DEL-KKD-033,ROW-033,Jagannaickpur Market,Atchampeta,Bicycle,2026-11-04 09:19,2.8,Medium,20,2026-11-04 09:39,Cancelled,,,Simulated,Incorrect hostel address
+DEL-KKD-034,ROW-034,Cinema Road Commercial,Ramanayyapeta (JNTUK),Scooter,2026-11-04 11:26,3.9,Medium,15,2026-11-04 11:41,Completed,2026-11-04 11:42,16.9,Simulated,Delivered on schedule
+DEL-KKD-035,ROW-035,Kakinada Main Road,Sarpavaram Junction,Scooter,2026-11-04 13:09,4.4,High,20,2026-11-04 13:29,Cancelled,,,Simulated,Customer cancelled order post-pickup
+DEL-KKD-036,ROW-036,Jagannaickpur Market,Gaigolupadu Hostels,Scooter,2026-11-04 16:20,3.8,Low,18,2026-11-04 16:38,Completed,2026-11-04 16:34,14.3,Simulated,Rider took shortcut
+DEL-KKD-037,ROW-037,Jagannaickpur Market,Ramanayyapeta (JNTUK),Bicycle,2026-11-04 18:23,1.8,Jam,20,2026-11-04 18:43,Completed,2026-11-04 18:42,19.2,Simulated,Delivered on schedule
+DEL-KKD-038,ROW-038,Jagannaickpur Market,Gaigolupadu Hostels,Scooter,2026-11-04 20:05,6.2,Jam,31,2026-11-04 20:36,Completed,2026-11-04 20:35,30.6,Simulated,Delivered on schedule
+DEL-KKD-039,ROW-039,Cinema Road Commercial,Ramanayyapeta (JNTUK),Bicycle,2026-11-04 22:29,1.2,Medium,17,2026-11-04 22:46,Completed,2026-11-04 22:47,18.7,Simulated,Delivered on schedule
+DEL-KKD-040,ROW-040,Cinema Road Commercial,Sarpavaram Junction,Scooter,2026-11-05 00:16,5.0,Medium,18,2026-11-05 00:34,Completed,2026-11-05 00:40,24.6,Simulated,Signal delays encountered
+DEL-KKD-041,ROW-041,Kakinada Main Road,Ramanayyapeta (JNTUK),Bicycle,2026-11-05 03:09,1.2,Low,10,2026-11-05 03:19,Completed,2026-11-05 03:21,12.1,Simulated,Delivered on schedule
+DEL-KKD-042,ROW-042,Jagannaickpur Market,Ramanayyapeta (JNTUK),Scooter,2026-11-05 05:37,5.2,Medium,18,2026-11-05 05:55,Completed,2026-11-05 05:57,20.9,Simulated,Signal delays encountered
+DEL-KKD-043,ROW-043,Cinema Road Commercial,Ramanayyapeta (JNTUK),Scooter,2026-11-05 07:38,5.9,Medium,20,2026-11-05 07:58,Completed,2026-11-05 07:59,21.1,Simulated,Delivered on schedule
+DEL-KKD-044,ROW-044,Kakinada Main Road,Atchampeta,Scooter,2026-11-05 09:28,3.9,Medium,15,2026-11-05 09:43,Cancelled,,,Simulated,Customer cancelled order post-pickup
+DEL-KKD-045,ROW-045,Cinema Road Commercial,Atchampeta,Scooter,2026-11-05 11:37,4.9,Low,16,2026-11-05 11:53,Completed,2026-11-05 11:59,22.9,Simulated,Signal delays encountered
+DEL-KKD-046,ROW-046,Cinema Road Commercial,Sarpavaram Junction,Scooter,2026-11-05 14:44,6.7,Jam,27,2026-11-05 15:11,Completed,2026-11-05 15:09,25.8,Simulated,Delivered on schedule
+DEL-KKD-047,ROW-047,Jagannaickpur Market,Ramanayyapeta (JNTUK),Bicycle,2026-11-05 16:27,2.2,Low,15,2026-11-05 16:42,Unfinished,,,Simulated,Scooter mechanical breakdown
+DEL-KKD-048,ROW-048,Jagannaickpur Market,Ramanayyapeta (JNTUK),Bicycle,2026-11-05 18:11,2.6,Jam,24,2026-11-05 18:35,Completed,2026-11-05 18:34,23.3,Simulated,Delivered on schedule
+DEL-KKD-049,ROW-049,Jagannaickpur Market,Sarpavaram Junction,Scooter,2026-11-05 20:29,3.4,High,22,2026-11-05 20:51,Completed,2026-11-05 20:46,17.5,Simulated,Rider took shortcut
+DEL-KKD-050,ROW-050,Cinema Road Commercial,Sarpavaram Junction,Scooter,2026-11-05 22:43,3.7,Medium,15,2026-11-05 22:58,Completed,2026-11-05 23:02,19.5,Simulated,Signal delays encountered
+DEL-KKD-051,ROW-051,Jagannaickpur Market,Atchampeta,Scooter,2026-11-06 01:17,5.0,Low,16,2026-11-06 01:33,Completed,2026-11-06 01:37,20.3,Simulated,Signal delays encountered
+DEL-KKD-052,ROW-052,Jagannaickpur Market,Sarpavaram Junction,Scooter,2026-11-06 03:16,4.9,Low,21,2026-11-06 03:37,Completed,2026-11-06 03:38,22.1,Simulated,Delivered on schedule
+DEL-KKD-053,ROW-053,Kakinada Main Road,Gaigolupadu Hostels,Scooter,2026-11-06 05:23,6.1,Medium,21,2026-11-06 05:44,Completed,2026-11-06 05:40,17.5,Simulated,Rider took shortcut
+DEL-KKD-054,ROW-054,Kakinada Main Road,Atchampeta,Scooter,2026-11-06 07:27,6.4,Medium,21,2026-11-06 07:48,Completed,2026-11-06 07:47,20.9,Simulated,Delivered on schedule
+DEL-KKD-055,ROW-055,Kakinada Main Road,Sarpavaram Junction,Scooter,2026-11-06 09:35,3.4,Medium,14,2026-11-06 09:49,Completed,2026-11-06 09:49,14.2,Simulated,Delivered on schedule
+DEL-KKD-056,ROW-056,Jagannaickpur Market,Gaigolupadu Hostels,Bicycle,2026-11-06 12:21,2.5,High,22,2026-11-06 12:43,Unfinished,,,Simulated,Customer phone unreachable at gate
+DEL-KKD-057,ROW-057,Kakinada Main Road,Atchampeta,Bicycle,2026-11-06 14:06,2.6,High,22,2026-11-06 14:28,Completed,2026-11-06 14:31,25.0,Simulated,Signal delays encountered
+DEL-KKD-058,ROW-058,Jagannaickpur Market,Gaigolupadu Hostels,Scooter,2026-11-06 16:26,6.9,Medium,23,2026-11-06 16:49,Completed,2026-11-06 16:50,24.5,Simulated,Delivered on schedule
+DEL-KKD-059,ROW-059,Jagannaickpur Market,Atchampeta,Bicycle,2026-11-06 18:43,2.6,High,22,2026-11-06 19:05,Completed,2026-11-06 19:08,25.1,Simulated,Signal delays encountered
+DEL-KKD-060,ROW-060,Cinema Road Commercial,Gaigolupadu Hostels,Scooter,2026-11-06 20:32,4.3,Jam,21,2026-11-06 20:53,Cancelled,,,Simulated,Customer cancelled order post-pickup
+DEL-KKD-061,ROW-061,Cinema Road Commercial,Sarpavaram Junction,Scooter,2026-11-06 23:32,6.1,Medium,21,2026-11-06 23:53,Completed,2026-11-06 23:51,19.9,Simulated,Delivered on schedule
+DEL-KKD-062,ROW-062,Kakinada Main Road,Ramanayyapeta (JNTUK),Scooter,2026-11-07 01:36,6.6,Low,20,2026-11-07 01:56,Cancelled,,,Simulated,Customer cancelled order post-pickup
+DEL-KKD-063,ROW-063,Jagannaickpur Market,Sarpavaram Junction,Scooter,2026-11-07 03:39,3.5,Low,17,2026-11-07 03:56,Completed,2026-11-07 03:56,17.9,Simulated,Delivered on schedule
+DEL-KKD-064,ROW-064,Jagannaickpur Market,Gaigolupadu Hostels,Scooter,2026-11-07 05:35,6.2,Low,19,2026-11-07 05:54,Completed,2026-11-07 05:57,22.2,Simulated,Signal delays encountered
+DEL-KKD-065,ROW-065,Kakinada Main Road,Gaigolupadu Hostels,Bicycle,2026-11-07 07:12,2.9,Medium,20,2026-11-07 07:32,Completed,2026-11-07 07:33,21.5,Simulated,Delivered on schedule
+DEL-KKD-066,ROW-066,Kakinada Main Road,Atchampeta,Bicycle,2026-11-07 10:12,2.3,Medium,18,2026-11-07 10:30,Completed,2026-11-07 10:29,17.0,Simulated,Delivered on schedule
+DEL-KKD-067,ROW-067,Cinema Road Commercial,Ramanayyapeta (JNTUK),Bicycle,2026-11-07 12:24,1.6,High,17,2026-11-07 12:41,Completed,2026-11-07 12:38,14.7,Simulated,Delivered on schedule
+DEL-KKD-068,ROW-068,Kakinada Main Road,Sarpavaram Junction,Scooter,2026-11-07 14:22,6.7,High,25,2026-11-07 14:47,Completed,2026-11-07 14:44,22.7,Simulated,Delivered on schedule
+DEL-KKD-069,ROW-069,Jagannaickpur Market,Ramanayyapeta (JNTUK),Scooter,2026-11-07 16:37,3.9,Medium,15,2026-11-07 16:52,Completed,2026-11-07 16:57,20.6,Simulated,Signal delays encountered
+DEL-KKD-070,ROW-070,Cinema Road Commercial,Sarpavaram Junction,Scooter,2026-11-07 18:29,6.4,Jam,26,2026-11-07 18:55,Cancelled,,,Simulated,Customer cancelled order post-pickup
+DEL-KKD-071,ROW-071,Kakinada Main Road,Sarpavaram Junction,Scooter,2026-11-07 21:05,5.0,High,21,2026-11-07 21:26,Unfinished,,,Simulated,Customer phone unreachable at gate
+DEL-KKD-072,ROW-072,Kakinada Main Road,Sarpavaram Junction,Scooter,2026-11-07 23:27,7.5,Low,22,2026-11-07 23:49,Completed,2026-11-07 23:48,21.4,Simulated,Delivered on schedule
+DEL-KKD-073,ROW-073,Kakinada Main Road,Ramanayyapeta (JNTUK),Bicycle,2026-11-08 01:17,1.5,Medium,14,2026-11-08 01:31,Completed,2026-11-08 01:35,18.4,Simulated,Signal delays encountered
+DEL-KKD-074,ROW-074,Kakinada Main Road,Atchampeta,Scooter,2026-11-08 03:12,4.7,Low,15,2026-11-08 03:27,Completed,2026-11-08 03:31,19.9,Simulated,Signal delays encountered
+DEL-KKD-075,ROW-075,Cinema Road Commercial,Ramanayyapeta (JNTUK),Scooter,2026-11-08 05:09,5.6,Medium,19,2026-11-08 05:28,Cancelled,,,Simulated,Customer cancelled order post-pickup
+DEL-KKD-076,ROW-076,Kakinada Main Road,Atchampeta,Scooter,2026-11-08 08:41,5.0,Low,16,2026-11-08 08:57,Completed,2026-11-08 08:58,17.3,Simulated,Delivered on schedule
+DEL-KKD-077,ROW-077,Cinema Road Commercial,Gaigolupadu Hostels,Scooter,2026-11-08 10:38,5.9,Medium,20,2026-11-08 10:58,Unfinished,,,Simulated,Customer phone unreachable at gate
+DEL-KKD-078,ROW-078,Jagannaickpur Market,Gaigolupadu Hostels,Scooter,2026-11-08 12:42,7.1,High,26,2026-11-08 13:08,Completed,2026-11-08 13:13,31.1,Simulated,Signal delays encountered
+DEL-KKD-079,ROW-079,Cinema Road Commercial,Sarpavaram Junction,Scooter,2026-11-08 14:21,3.8,Jam,20,2026-11-08 14:41,Cancelled,,,Simulated,Customer cancelled order post-pickup
+DEL-KKD-080,ROW-080,Jagannaickpur Market,Ramanayyapeta (JNTUK),Scooter,2026-11-08 16:15,4.6,Low,15,2026-11-08 16:30,Completed,2026-11-08 16:27,12.5,Simulated,Delivered on schedule
+DEL-KKD-081,ROW-081,Cinema Road Commercial,Gaigolupadu Hostels,Scooter,2026-11-08 19:20,4.9,Jam,23,2026-11-08 19:43,Completed,2026-11-08 19:42,22.1,Simulated,Delivered on schedule
+DEL-KKD-082,ROW-082,Cinema Road Commercial,Gaigolupadu Hostels,Scooter,2026-11-08 21:23,3.9,High,18,2026-11-08 21:41,Unfinished,,,Simulated,Customer phone unreachable at gate
+DEL-KKD-083,ROW-083,Kakinada Main Road,Ramanayyapeta (JNTUK),Bicycle,2026-11-08 23:16,1.2,Medium,12,2026-11-08 23:28,Completed,2026-11-08 23:33,17.2,Simulated,Signal delays encountered
+DEL-KKD-084,ROW-084,Kakinada Main Road,Ramanayyapeta (JNTUK),Scooter,2026-11-09 01:30,4.6,Low,15,2026-11-09 01:45,Completed,2026-11-09 01:46,16.3,Simulated,Delivered on schedule
+DEL-KKD-085,ROW-085,Cinema Road Commercial,Gaigolupadu Hostels,Scooter,2026-11-09 03:40,3.2,Low,12,2026-11-09 03:52,Completed,2026-11-09 03:57,17.9,Simulated,Signal delays encountered
+DEL-KKD-086,ROW-086,Cinema Road Commercial,Sarpavaram Junction,Scooter,2026-11-09 06:26,5.5,Medium,19,2026-11-09 06:45,Completed,2026-11-09 06:44,18.4,Simulated,Delivered on schedule
+DEL-KKD-087,ROW-087,Kakinada Main Road,Ramanayyapeta (JNTUK),Bicycle,2026-11-09 08:11,1.5,Low,12,2026-11-09 08:23,Completed,2026-11-09 08:20,9.0,Simulated,Rider took shortcut
+DEL-KKD-088,ROW-088,Jagannaickpur Market,Gaigolupadu Hostels,Scooter,2026-11-09 10:42,3.7,Low,13,2026-11-09 10:55,Completed,2026-11-09 10:56,14.7,Simulated,Delivered on schedule
+DEL-KKD-089,ROW-089,Jagannaickpur Market,Gaigolupadu Hostels,Scooter,2026-11-09 12:30,4.1,Jam,21,2026-11-09 12:51,Completed,2026-11-09 12:50,20.8,Simulated,Delivered on schedule
+DEL-KKD-090,ROW-090,Kakinada Main Road,Sarpavaram Junction,Scooter,2026-11-09 14:07,6.1,High,24,2026-11-09 14:31,Cancelled,,,Simulated,Incorrect hostel address
+DEL-KKD-091,ROW-091,Cinema Road Commercial,Ramanayyapeta (JNTUK),Scooter,2026-11-09 17:23,6.4,Medium,21,2026-11-09 17:44,Cancelled,,,Simulated,Parcel packaging torn in transit
+DEL-KKD-092,ROW-092,Jagannaickpur Market,Atchampeta,Scooter,2026-11-09 19:10,4.7,High,25,2026-11-09 19:35,Unfinished,,,Simulated,Scooter mechanical breakdown
+DEL-KKD-093,ROW-093,Jagannaickpur Market,Sarpavaram Junction,Bicycle,2026-11-09 21:08,1.5,Jam,18,2026-11-09 21:26,Cancelled,,,Simulated,Parcel packaging torn in transit
+DEL-KKD-094,ROW-094,Jagannaickpur Market,Gaigolupadu Hostels,Bicycle,2026-11-09 23:07,2.7,Low,18,2026-11-09 23:25,Unfinished,,,Simulated,Scooter mechanical breakdown
+DEL-KKD-095,ROW-095,Cinema Road Commercial,Ramanayyapeta (JNTUK),Scooter,2026-11-10 01:08,7.4,Low,22,2026-11-10 01:30,Completed,2026-11-10 01:29,21.2,Simulated,Delivered on schedule
+DEL-KKD-096,ROW-096,Cinema Road Commercial,Ramanayyapeta (JNTUK),Scooter,2026-11-10 04:12,5.6,Medium,19,2026-11-10 04:31,Completed,2026-11-10 04:30,18.7,Simulated,Delivered on schedule
+DEL-KKD-097,ROW-097,Kakinada Main Road,Ramanayyapeta (JNTUK),Scooter,2026-11-10 06:24,6.3,Low,19,2026-11-10 06:43,Unfinished,,,Simulated,Severe road waterlogging
+DEL-KKD-098,ROW-098,Kakinada Main Road,Ramanayyapeta (JNTUK),Scooter,2026-11-10 08:15,3.6,Low,13,2026-11-10 08:28,Completed,2026-11-10 08:27,12.4,Simulated,Delivered on schedule
+DEL-KKD-099,ROW-099,Jagannaickpur Market,Atchampeta,Bicycle,2026-11-10 10:06,1.1,Low,10,2026-11-10 10:16,Cancelled,,,Simulated,Customer cancelled order post-pickup
+DEL-KKD-100,ROW-100,Cinema Road Commercial,Sarpavaram Junction,Bicycle,2026-11-10 12:19,1.2,Jam,17,2026-11-10 12:36,Completed,2026-11-10 12:37,18.1,Simulated,Delivered on schedule
